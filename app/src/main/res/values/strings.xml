@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Who Owes Me</string>
+
+    <!-- Home screen -->
+    <string name="total_owed_label">Total owed to you</string>
+    <plurals name="debts_count">
+        <item quantity="one">%1$d unpaid</item>
+        <item quantity="other">%1$d unpaid</item>
+    </plurals>
+    <string name="empty_debts">No debts yet. Tap + to add one.</string>
+    <string name="add_debt">Add debt</string>
+    <string name="mark_paid">Mark paid</string>
+
+    <!-- Add Debt screen -->
+    <string name="add_debt_title">Add debt</string>
+    <string name="person_name_label">Who owes you?</string>
+    <string name="amount_label">How much?</string>
+    <string name="currency_label">Currency</string>
+    <string name="save_debt">Save</string>
+
+    <!-- Validation errors -->
+    <string name="error_name_required">Enter a name</string>
+    <string name="error_name_too_long">Name is too long (max 40 characters)</string>
+    <string name="error_amount_required">Enter an amount</string>
+    <string name="error_amount_invalid">Enter a valid amount</string>
+</resources>
